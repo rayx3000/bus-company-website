@@ -116,6 +116,9 @@
 
     .popular-routes-section{
         width: 85.5vw;
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
         
         .popular-routes-header{
             display: flex;
@@ -172,6 +175,13 @@
                 color: white;
                 transform: scale(0.95);
             }
+        }
+
+        .popular-routes-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            padding-bottom: 35px;
         }
     }
 }

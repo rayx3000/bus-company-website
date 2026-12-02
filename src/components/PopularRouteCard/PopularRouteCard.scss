@@ -1,0 +1,25 @@
+.popular-route-card{
+    border: 1px solid #505050;
+    border-radius: 12px;
+    position: relative;
+    padding: 25px 25px 3px;
+    cursor: pointer;
+
+    .route-price-duration-section{
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 35px;
+        gap: 20px;
+
+        #price{
+            font-weight: bold;
+        }
+    }
+
+    &:hover{
+        transform: scale(1.02);
+        border: 2px solid rgb(119, 29, 64);
+    }
+}

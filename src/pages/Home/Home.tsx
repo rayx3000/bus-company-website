@@ -3,6 +3,7 @@ import "./Home.scss"
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowRightLong , faBusSide} from "@fortawesome/free-solid-svg-icons";
 import { resourceCardData } from "../../data/resourceCardData.js";
+import { popularRouteData } from "../../data/popularRouteData.js";
 import ResourceCard from "../../components/ResourceCard/ResourceCard";
 import PopularRouteCard from "../../components/PopularRouteCard/PopularRouteCard.js";
 
@@ -59,8 +60,15 @@ const Home = () => {
           </div>
         </div>
         <div className="popular-routes-grid">
-          <PopularRouteCard />
-        </div>
+          {popularRouteData.map((card) => (
+            <PopularRouteCard 
+                routeFrom={card.routeFrom} 
+                routeTo={card.routeTo} 
+                routeSchedule={card.schedule} 
+                routeDuration={card.durationRange} 
+                routePrice={card.priceRange} />
+          ))}
+          </div>
       </div>
     </div>
   )
