@@ -4,8 +4,10 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowRightLong , faBusSide} from "@fortawesome/free-solid-svg-icons";
 import { resourceCardData } from "../../data/resourceCardData.js";
 import { popularRouteData } from "../../data/popularRouteData.js";
+import { busTypeData } from "../../data/busTypeData.js";
 import ResourceCard from "../../components/ResourceCard/ResourceCard";
 import PopularRouteCard from "../../components/PopularRouteCard/PopularRouteCard.js";
+import BusTypeCard from "../../components/BusTypeCard/BusTypeCard.js";
 
 
 const Home = () => {
@@ -70,6 +72,25 @@ const Home = () => {
           ))}
           </div>
       </div>
+      <div className="types-of-bus-section">
+        <div className="types-of-bus-header">
+          <h1>Choose Your Comfort Level</h1>
+          <p>From budget friendly to air conditoned bus, including third party ones, we have 
+            options for every traveler</p>
+        </div>
+        <div className="types-of-bus">
+          {busTypeData.map((card) => (
+            <BusTypeCard 
+                busType={card.busType} 
+                busSeating={card.busSeating}
+                busPassengers={card.busPassengers} 
+                busDescription={card.busDescription} 
+                busPrice={card.busPrice}
+              />
+          ))}
+        </div>
+      </div>
+      <div className="start-journey-section"></div>
     </div>
   )
 }
