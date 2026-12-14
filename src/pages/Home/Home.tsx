@@ -90,7 +90,24 @@ const Home = () => {
           ))}
         </div>
       </div>
-      <div className="start-journey-section"></div>
+      <div className="start-journey-section">
+        <div className="journey-bus-icon">
+          <FontAwesomeIcon icon={faBusSide} />
+        </div>
+        <div className="start-journey-message">
+          <h1>Ready to Start Your Journey?</h1>
+          <p>Ready to travel? Find Ceres Liner tickets through trusted third-party booking sites like BookTickets.ph. This guide does not sell tickets.</p>
+        </div>
+        <div className="start-journey-btns">
+          <button className="find-tickets-btn">
+            <span>Find Tickets</span>
+            <FontAwesomeIcon icon={faArrowRightLong} />
+          </button>
+          <button className="check-sched-btn">
+            Check Schedules
+          </button>
+        </div>
+      </div>
     </div>
   )
 }
