@@ -1,0 +1,155 @@
+.booking{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+
+    .booking-header-section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        h1{
+            font-size: 3.5em;
+            margin-bottom: -5px;
+        }
+
+        p:first-of-type{
+            font-size: 1.2em;
+            color: #333
+        }
+
+        p:last-of-type{
+            margin-top: -5px;
+        }
+
+        .booking-form{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #f2511f;
+            background: linear-gradient(348deg, rgba(242, 81, 31, 1) 0%, rgba(252, 81, 81, 1) 100%);
+            border-radius: 20px;
+            padding: 8px 30px;
+    
+            .booking-type{
+                padding: 5px;
+            }
+
+            .booking-type {
+                display: inline-flex;
+                align-items: center;
+                gap: 5px;
+                padding: 6px;
+                background-color: #eef2f7;
+                border-radius: 50px;
+                border: 1px solid #e2e8f0;
+                }
+
+            .booking-type label {
+                position: relative;
+                cursor: pointer;
+            }
+
+            .booking-type input {
+                position: absolute;
+                opacity: 0;
+                width: 1px;
+                height: 1px;
+            }
+
+            .booking-type label span {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 12px 24px;
+                border-radius: 50px;
+                font-size: 15px;
+                font-weight: 600;
+                color: #8b6b64;
+                white-space: nowrap;
+                user-select: none;
+                transition: all 0.3s ease;
+            }
+
+            .booking-type label:hover span {
+                background-color: #dbeafe;
+                color: #eb2525;
+            }
+
+            .booking-type input:checked + span {
+                background-color: #eb2525;
+                color: white;
+                box-shadow: 0 4px 12px rgba(235, 60, 37, 0.3);
+            }
+
+            .booking-type label:active span {
+                transform: scale(0.95);
+            }
+
+            .booking-type input:focus-visible + span {
+                outline: 2px solid #f33434;
+                outline-offset: 3px;
+            }
+
+            .booking-form-box{
+                height: 100%;
+                width: 100%;
+                gap: 1rem;
+                padding: 8px;
+
+                form{
+                    display: flex;
+                    flex-wrap: wrap;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 12px;
+
+                    label{
+                        display: flex;
+                        gap: 12px;
+                        flex-direction: column;
+
+                        span{
+                            font-weight: 500;
+                        }
+
+                        :is(input, select){
+                            padding: 8px;
+                            border-radius: 12px;
+                            border: none;
+                            background-color: rgb(255, 197, 153);
+                            width: 180px;
+                        }
+                    }
+
+
+                    .find-ticket-btn{
+                        background: #f7484b;
+                        background: radial-gradient(circle, rgba(247, 72, 75, 1) 0%, rgba(224, 22, 22, 0.8) 100%);
+                        color: white;
+                        padding: 13.5px;
+                        border-radius: 20px;
+                        align-self: flex-end;
+                    
+
+                        &:hover{
+                            background: #ff4a4d;
+                            background: radial-gradient(circle, rgba(255, 74, 77, 1) 0%, rgba(255, 66, 66, 0.8) 100%);
+                            transform: scale(1.02);
+                        }
+
+                        &:active{
+                            background: #f08a7d;
+                            background: radial-gradient(circle, rgba(240, 138, 125, 1) 0%, rgba(237, 22, 2, 0.8) 100%);
+                            transform: scale(0.975);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
