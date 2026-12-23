@@ -1,6 +1,25 @@
-import { faLocationDot } from '@fortawesome/free-solid-svg-icons';
+import { faClock, faCreditCard, faHeadphones, faLocationDot, faShield } from '@fortawesome/free-solid-svg-icons';
 import './Booking.scss'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import WhyUseThisCard from '../../components/WhyUseThisCard/WhyUseThisCard';
+
+const whyUseCardData = [{
+  icon: faClock,
+  name: "24/7 Ticket Search",
+  description: "Find tickets anytime, anywhere"
+},{
+  icon: faShield,
+  name: "Safe Travel",
+  description: "Well-maintained buses"
+},{
+  icon: faCreditCard,
+  name: "Secure Payment",
+  description: "Multiple payment options"
+},{
+  icon: faHeadphones,
+  name: "Best Service",
+  description: "Friendly crew onboard"
+}]
 
 const Booking = () => {
   return (
@@ -61,7 +80,17 @@ const Booking = () => {
           </div>
         </div>
       </div>
-      <div></div>
+      <div className='why-use-this-section'>
+        <div className='why-use-this-header'>
+          <h1>Why Use This Guide?</h1>
+          <p>Clear, up-to-date travel infomation to guide and help you find the right ticket in your journey</p>
+        </div>
+        <div className='why-use-this-container'>
+          {whyUseCardData.map((card) => (
+            <WhyUseThisCard icon={card.icon} name={card.name} description={card.description}/>
+          ))}
+        </div>
+      </div>
       <div></div>
       <div></div>
       <div></div>
